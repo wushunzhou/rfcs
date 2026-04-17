@@ -10,7 +10,7 @@ assignees: ''
 - **Start Date:** (fill me in with today's date, YYYY-MM-DD)
 - **Target Version:** (0.14 / 0.15)
 - **Reference Issues:** (fill in existing related issues, if any)
-- **Implementation PR:** (leave this empty)
+- **Implementation PR:** (add the related PR in https://github.com/moleculerjs/moleculer when it exists)
 
 # Summary
 

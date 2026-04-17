@@ -2,6 +2,7 @@
 
 # Request-For-Comments
 RFCs are in the [Issues](https://github.com/moleculerjs/rfcs/issues)
+Implementations belong in [moleculerjs/moleculer](https://github.com/moleculerjs/moleculer), and the RFC issue's `Implementation PR` field should link to the corresponding PR there.
 
 # Contact
 Copyright (c) 2016-2019 MoleculerJS
